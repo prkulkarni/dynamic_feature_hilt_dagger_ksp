@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.myapp">
+
+    <application
+        android:name=".MyApp"
+        android:icon="@drawable/outline_3p_24"
+        android:label="Hilt Dynamic Feature Sample"
+        android:theme="@style/Theme.HiltDynamicFeatureSample">
+        <!-- The base app doesn’t need a launcher activity since the dynamic
+             feature can host the UI -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

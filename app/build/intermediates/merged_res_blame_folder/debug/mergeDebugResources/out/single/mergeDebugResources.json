@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/Users/prasadkulkarni/.gradle/daemon/8.9/com.example.myapp-debug-24:/drawable_outline_3p_24.xml.flat",
+        "source": "/Users/prasadkulkarni/.gradle/daemon/8.9/com.example.myapp-main-26:/drawable/outline_3p_24.xml"
+    },
+    {
+        "merged": "com.example.myapp-debug-24:/drawable_baseline_ac_unit_24.xml.flat",
+        "source": "com.example.myapp-main-26:/drawable/baseline_ac_unit_24.xml"
+    }
+]

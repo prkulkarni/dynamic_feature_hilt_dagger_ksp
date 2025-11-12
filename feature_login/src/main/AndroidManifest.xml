@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.feature_login">
+
+    <application>
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:icon="@drawable/baseline_ac_unit_24"
+            android:label="Login Feature"
+            android:theme="@style/Theme.HiltDynamicFeatureSample" />
+    </application>
+
+</manifest>

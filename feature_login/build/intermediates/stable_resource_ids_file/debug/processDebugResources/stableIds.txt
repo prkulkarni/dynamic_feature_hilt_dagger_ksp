@@ -1,0 +1,1 @@
+com.example.myapp:drawable/baseline_ac_unit_24 = 0x7e010000

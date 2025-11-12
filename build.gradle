@@ -1,0 +1,8 @@
+// Top-level Gradle build placeholder
+// Root build.gradle
+// No repositories or buildscript block needed anymore
+
+// (Optional) You can keep this if you want to apply global config
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

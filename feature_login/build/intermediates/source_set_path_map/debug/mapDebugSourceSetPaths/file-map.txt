@@ -1,0 +1,7 @@
+com.example.feature_login-pngs-0 /Users/prasadkulkarni/develop/HiltDynamicFeatureSample/feature_login/build/generated/res/pngs/debug
+com.example.feature_login-resValues-1 /Users/prasadkulkarni/develop/HiltDynamicFeatureSample/feature_login/build/generated/res/resValues/debug
+com.example.feature_login-packageDebugResources-2 /Users/prasadkulkarni/develop/HiltDynamicFeatureSample/feature_login/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.feature_login-packageDebugResources-3 /Users/prasadkulkarni/develop/HiltDynamicFeatureSample/feature_login/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.feature_login-debug-4 /Users/prasadkulkarni/develop/HiltDynamicFeatureSample/feature_login/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.feature_login-debug-5 /Users/prasadkulkarni/develop/HiltDynamicFeatureSample/feature_login/src/debug/res
+com.example.feature_login-main-6 /Users/prasadkulkarni/develop/HiltDynamicFeatureSample/feature_login/src/main/res

@@ -1,0 +1,1 @@
+:feature_login::debug;Capability: group='HiltDynamicFeatureSample', name='feature_login'
